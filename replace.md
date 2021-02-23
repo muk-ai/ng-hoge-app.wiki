@@ -1,0 +1,6 @@
+## firebase
+
+```
+src/environments/environment.prod.ts
+src/environments/environment.ts
+```
